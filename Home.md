@@ -1,4 +1,5 @@
-Welcome to the toni wikihttp://mullbrand.com/las-10-mejores-herramientas-para-gestionar-las-redes-sociales/
+Welcome to the toni wiki
+http://mullbrand.com/las-10-mejores-herramientas-para-gestionar-las-redes-sociales/
 https://www.easel.ly/ -> Editar imágenes
 https://www.befunky.com/create/collage/ MUY BUENO
 https://www.allfree-clipart.com/
@@ -49,7 +50,7 @@ https://www.photopea.com/ -> Similar a photoshop
 
 http://www.ejerciciodeingles.com/verbos/
 
-https://gestiona4.madrid.org/ases_app/
+https://gestiona4.madrid.org/ases_app/ -> nominas
 
 
 
